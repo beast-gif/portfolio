@@ -1,6 +1,8 @@
 import { useState } from 'react'
 import { Send } from 'lucide-react'
 
+const EMAIL = 'saiamrithredcr7@gmail.com'
+
 export default function Contact() {
   const [form, setForm] = useState({ name: '', email: '', msg: '' })
   const [sent, setSent] = useState(false)
@@ -9,7 +11,7 @@ export default function Contact() {
     e.preventDefault()
     const subject = encodeURIComponent(`Portfolio inquiry from ${form.name}`)
     const body = encodeURIComponent(`${form.msg}\n\n— ${form.name} (${form.email})`)
-    window.location.href = `mailto:bl.en.u4eac23051@bl.students.amrita.edu?subject=${subject}&body=${body}`
+    window.location.href = `mailto:${EMAIL}?subject=${subject}&body=${body}`
     setSent(true)
   }
 
@@ -22,13 +24,13 @@ export default function Contact() {
       <div className="contact-wrap">
         <div className="contact-info">
           <p className="contact-lead">
-            Open to internships, collaborations, and interesting problems.
+            Open to AI/ML roles, internships, and interesting problems.
           </p>
           <div className="contact-meta">
             <div>
               <span>Email</span>
-              <a href="mailto:bl.en.u4eac23051@bl.students.amrita.edu" style={{ color: 'var(--ink)', textDecoration: 'none', fontSize: '13px', wordBreak: 'break-all' }}>
-                bl.en.u4eac23051@bl.students.amrita.edu
+              <a href={`mailto:${EMAIL}`} style={{ color: 'var(--ink)', textDecoration: 'none', fontSize: '13px', wordBreak: 'break-all' }}>
+                {EMAIL}
               </a>
             </div>
             <div>
@@ -49,7 +51,7 @@ export default function Contact() {
           <textarea required rows="5" placeholder="Your message"
             value={form.msg} onChange={e => setForm({ ...form, msg: e.target.value })} />
           <button type="submit" className="btn btn-primary">
-            <Send size={14} /> {sent ? 'Sent' : 'Send message'}
+            <Send size={14} /> {sent ? 'Finish in your email app' : 'Send message'}
           </button>
         </form>
       </div>
