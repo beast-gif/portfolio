@@ -1,10 +1,14 @@
 import { motion } from 'framer-motion'
 
 const groups = [
-  { label: 'Languages', items: ['Python', 'Java', 'C', 'Kotlin'] },
-  { label: 'AI / ML', items: ['PyTorch', 'TensorFlow', 'Scikit-learn', 'NLP', 'Computer Vision'] },
-  { label: 'Web & Backend', items: ['Flask', 'React', 'REST APIs', 'MySQL'] },
-  { label: 'Tooling', items: ['Git', 'Linux', 'Manim'] },
+  { label: 'Languages', items: ['Python', 'Java', 'C', 'Kotlin', 'JavaScript', 'TypeScript', 'SQL'] },
+  { label: 'Agentic AI', items: ['LangGraph', 'LangChain', 'MCP', 'Multi-Agent Systems', 'Tool Calling', 'Human-in-the-Loop'] },
+  { label: 'LLMs & RAG', items: ['RAG', 'Prompt Engineering', 'Embeddings', 'Reranking', 'LLM Routing', 'LLM Evaluation', 'Ollama'] },
+  { label: 'AI / ML', items: ['PyTorch', 'TensorFlow', 'Scikit-learn', 'NLP', 'Computer Vision', 'Transformers', 'LoRA Fine-Tuning', 'Reinforcement Learning', 'Speech Processing'] },
+  { label: 'Web & Backend', items: ['FastAPI', 'Flask', 'React', 'Node.js', 'REST APIs', 'WebSockets'] },
+  { label: 'Databases', items: ['MySQL', 'PostgreSQL', 'pgvector', 'ChromaDB', 'Firebase'] },
+  { label: 'Cloud & Tooling', items: ['Docker', 'Azure', 'Vercel', 'Firecracker', 'Git', 'Linux', 'Playwright', 'Manim'] },
+  { label: 'Embedded & IoT', items: ['ESP32', 'Raspberry Pi', 'UART', 'I2C', 'SPI'] },
 ]
 
 export default function Skills() {
