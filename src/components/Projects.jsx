@@ -112,26 +112,6 @@ const projects = [
     desc: 'ML models on structured datasets improving prediction insights by ~25%. Integrated DBMS for efficient querying and scalable data handling.',
     stack: ['Scikit-learn', 'MySQL', 'Pandas'],
   },
-  {
-    title: 'Campus Chat',
-    desc: 'LAN-based group chat app for campus with real-time messaging and a built-in AI assistant that falls back across three tiers of Groq and Gemini models.',
-    stack: ['Node.js', 'Socket.IO', 'Groq', 'Gemini'],
-  },
-  {
-    title: 'MRTA Warehouse Control System',
-    desc: 'Multi-robot task allocation for warehouses, using auctions to assign each task to a robot, with a web control interface.',
-    stack: ['FastAPI', 'Python', 'JavaScript', 'Robotics'],
-  },
-  {
-    title: 'SensPnP',
-    desc: 'ESP32 plug-and-play detector that automatically identifies whether a connected sensor speaks UART, I2C or SPI.',
-    stack: ['ESP32', 'UART', 'I2C', 'SPI', 'Embedded'],
-  },
-  {
-    title: 'Disaster Tweet Analysis',
-    desc: 'MapReduce pipeline for analysing disaster-related tweets, built for an IoT and Cloud Computing course.',
-    stack: ['MapReduce', 'Big Data'],
-  },
 ]
 
 export default function Projects() {
