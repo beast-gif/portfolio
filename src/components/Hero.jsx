@@ -37,14 +37,14 @@ export default function Hero() {
     const t = setInterval(() => setTime(new Date()), 1000)
     return () => clearInterval(t)
   }, [])
-  const clock = time.toLocaleTimeString('en-GB', { hour12: false })
+  const clock = time.toLocaleTimeString('en-GB', { hour12: false, timeZone: 'Asia/Kolkata' })
 
   return (
     <section className="hero" id="home">
       <div className="hud">
         <div className="hud-row"><span>LOC</span> Bangalore, IN</div>
         <div className="hud-row"><span>TIME</span> {clock} IST</div>
-        <div className="hud-row"><span>STATUS</span> <em>Open to internships</em></div>
+        <div className="hud-row"><span>STATUS</span> <em>Open to AI/ML roles & internships</em></div>
       </div>
 
       <div className="tech-orbit" aria-hidden="true">
@@ -63,7 +63,7 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
         >
-          Available for internships · 2026
+          Available for AI/ML roles · 2027
         </motion.div>
 
         <h1 className="hero-name">
@@ -77,7 +77,7 @@ export default function Hero() {
           animate={{ opacity: 1 }}
           transition={{ duration: 0.6, delay: 1.3 }}
         >
-          Engineer · <strong>AI/ML</strong> · <strong>Full-stack</strong> · <strong>RAG</strong>
+          AI Engineer · <strong>Agentic AI</strong> · <strong>RAG</strong> · <strong>Applied ML</strong>
         </motion.p>
 
         <motion.p
@@ -86,9 +86,10 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 1.5 }}
         >
-          EAC student at Amrita Vishwa Vidyapeetham. I build ML pipelines,RAG systems,
-          embedded systems, and full-stack apps — focused on shipping things
-          that actually work.
+          AI/ML intern at WeKan Enterprise Solutions and final-year Electronics and
+          Computer Engineering student at Amrita Vishwa Vidyapeetham. I build
+          multi-agent systems and RAG pipelines, co-authored a Q1 IEEE journal paper,
+          and co-created langchain-pattern, a Python package on PyPI.
         </motion.p>
 
         <motion.div
@@ -121,7 +122,7 @@ export default function Hero() {
           <span className="currently-dot"></span>
           <span className="currently-label">Currently</span>
           <span className="currently-text">
-            Exploring transformer architectures & building an RAG pipeline
+            Building a red-team vs blue-team arena for LLM security
           </span>
         </motion.div>
 
